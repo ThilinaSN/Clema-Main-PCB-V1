@@ -556,17 +556,13 @@ Value=
 
 [Parameter4]
 Name=Revision
-Value=1.0.0
+Value=1.1.1
 
 [Parameter5]
-Name=SheetSize
-Value=A4
-
-[Parameter6]
 Name=Title
 Value=Clema Main PCB V1
 
-[Parameter7]
+[Parameter6]
 Name=VersionRevision
 Value=
 
@@ -1581,6 +1577,7 @@ Net19=NetName=RS3_485_RX|NetColor=$004FA86A
 Net20=NetName=RS3_485_TX|NetColor=$004FA86A
 Net21=NetName=USB_D_N|NetColor=$00C6853D
 Net22=NetName=USB_D_P|NetColor=$00C6853D
+Net23=NetName=VBUS|NetColor=$009999EA
 
 [Comparison Options]
 ComparisonOptions0=Kind=Net|MinPercent=75|MinMatch=3|ShowMatch=0|UseName=-1|InclAllRules=0
